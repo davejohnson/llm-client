@@ -1,5 +1,8 @@
 # Compatibility checks
 
+Read [.agents/shared/WORKFLOW.md](.agents/shared/WORKFLOW.md) at the start of work. It covers shared engineering practice, including retries and state transitions.
+For substantive product design, use the shared [product-design guide](.agents/shared/product-design/SKILL.md) alongside project-specific guidance.
+
 When extending provider support, preserve every existing caller-selected model
 profile and its workload controls. Replay provider responses through the next
 real adapter request in tests, including opaque reasoning and assistant phase.
